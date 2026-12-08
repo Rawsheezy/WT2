@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop · Rasheed Oduro</title>
+<meta name="description" content="Buy Wrench Tale comics by Rasheed Oduro as a digital download or a printed copy. Prints coming soon.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#f4f0e8">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500&amp;display=swap&amp;text=WRENCHTALE%200123456789">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<a class="skip" href="#comics">Skip to the comics</a>
+
+<header class="bar">
+  <a class="bar__back" href="../"><span aria-hidden="true">←</span> Rasheed Oduro</a>
+  <nav aria-label="Shop">
+    <a href="#comics">Comics</a>
+    <a href="#prints">Prints</a>
+    <a href="#how">How it works</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <p class="label">The table</p>
+    <h1>Shop</h1>
+    <p class="hero__lead">Wrench Tale comics, as a download or a printed copy. Prints are on the way.</p>
+    <p class="banner" data-shop="banner">
+      <strong>Opening soon.</strong> Checkout is being set up. <a href="https://rawsheezy.substack.com/" rel="noopener">Kojo Flow</a> will say when it is live.
+    </p>
+  </section>
+
+  <section class="sec" id="comics">
+    <header class="sec__head">
+      <h2>Comics</h2>
+      <p>Every issue comes two ways. Pick one on the card.</p>
+    </header>
+    <ul class="shelf" data-shop="comics"></ul>
+    <noscript><p class="empty">The comic list needs JavaScript to load. The issues are Wrench Tale: A New Place, Discovery and Junction.</p></noscript>
+  </section>
+
+  <section class="sec" id="prints">
+    <header class="sec__head">
+      <h2>Prints</h2>
+    </header>
+    <ul class="shelf" data-shop="prints" hidden></ul>
+    <p class="empty" data-shop="prints-empty">Prints are being prepared and will be listed here.</p>
+  </section>
+
+  <section class="sec" id="how">
+    <header class="sec__head">
+      <h2>How buying works</h2>
+    </header>
+    <ol class="steps">
+      <li><strong>Pick a format.</strong> Digital to read on a screen, or print to hold.</li>
+      <li><strong>Pay on a secure checkout page.</strong> Payment is handled by a dedicated checkout service. This site never sees or stores your card details.</li>
+      <li><strong>Get your comic.</strong> Digital copies come as a download. Printed copies are posted to you.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Rasheed Oduro</span>
+  <nav aria-label="Elsewhere">
+    <a href="../wrenchtale/">Read Wrench Tale</a>
+    <a href="../sheednshell/">Sheed n' Shell</a>
+    <a href="../portfolio/">Portfolio</a>
+  </nav>
+</footer>
+
+<script src="products.js" defer></script>
+<script src="shop.js" defer></script>
+</body>
+</html>

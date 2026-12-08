@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheed n' Shell · A slice-of-life couples comedy</title>
+<meta name="description" content="Sheed n' Shell is a black and white comic strip by Rasheed Oduro about married life. A new strip every other Monday.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<script src="theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400..800&amp;display=swap">
+<link rel="stylesheet" href="sns.css">
+</head>
+<body>
+<a class="skip" href="#strip">Skip to the comic</a>
+
+<div class="util">
+  <a href="../"><span aria-hidden="true">←</span> Rasheed Oduro</a>
+  <button type="button" class="lamp" data-sns="lamp" aria-pressed="false">Lights off</button>
+</div>
+
+<header class="mast">
+  <p class="mast__bubble">A slice-of-life couples comedy!</p>
+  <h1 class="mast__title">Sheed <span>n'</span> Shell</h1>
+  <svg class="mast__squiggle" viewBox="0 0 400 18" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+    <path d="M4 10c22-9 38 9 60 0s38-9 60 0 38 9 60 0 38-9 60 0 38 9 60 0 38-9 60 0 22 6 32 2" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <nav class="mast__nav" aria-label="Sheed n' Shell">
+    <a href="#strip">The strip</a>
+    <a href="#archive">Archive</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="reader" id="strip" data-reader-root aria-label="Comic strip">
+    <div class="reader__head">
+      <h2 data-reader="title" aria-live="polite">Strip</h2>
+      <span class="reader__count" data-reader="counter"></span>
+    </div>
+
+    <div class="stage" data-reader="stage"></div>
+
+    <nav class="pager" aria-label="Strips">
+      <button type="button" class="pill" data-reader="first"><span aria-hidden="true">«</span> First</button>
+      <button type="button" class="pill pill--big" data-reader="prev"><span aria-hidden="true">←</span> Back</button>
+      <button type="button" class="pill pill--round" data-reader="random" aria-label="Random strip" title="Random strip">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="pill pill--big pill--ink" data-reader="next">Next <span aria-hidden="true">→</span></button>
+      <button type="button" class="pill" data-reader="last">Latest <span aria-hidden="true">»</span></button>
+    </nav>
+    <p class="reader__hint">Arrow keys and swipes work too.</p>
+  </section>
+
+  <section class="block" id="archive">
+    <h2 class="block__title">Every strip so far</h2>
+    <ol class="tiles" data-sns="archive"></ol>
+  </section>
+
+  <section class="block about" id="about">
+    <div>
+      <h2 class="block__title">About the strip</h2>
+      <p>Sheed n' Shell is a slice-of-life couples comedy, drawn from real life with my wife. Small moments, big reactions, no colour required.</p>
+      <p>A new strip goes up <strong>every other Monday</strong>.</p>
+      <p class="about__links">
+        <a class="pill pill--ink" href="https://sheednshell.substack.com/" rel="noopener">Get strips by email</a>
+        <a class="pill" href="../wrenchtale/">Read Wrench Tale</a>
+      </p>
+    </div>
+    <ul class="couple" aria-label="The couple">
+      <li><span class="couple__pic" aria-hidden="true"></span>Sheed</li>
+      <li><span class="couple__pic couple__pic--b" aria-hidden="true"></span>Shell</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>© 2026 Rasheed Oduro. Drawn with ink, love and mild exasperation.</p>
+  <p><a href="../">rasheedoduro.com</a> · <a href="../portfolio/">Portfolio</a> · <a href="../shop/">Shop</a> · <a href="https://rawsheezy.substack.com/" rel="noopener">Kojo Flow</a></p>
+</footer>
+
+<script src="../assets/reader.js" defer></script>
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>

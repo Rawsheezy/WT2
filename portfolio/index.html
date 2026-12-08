@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rasheed Oduro · Portfolio</title>
+<meta name="description" content="Portfolio of Rasheed Oduro, engineer and illustrator: comics, character design, illustration and engineering projects.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#f5f1e8">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&amp;display=swap">
+<link rel="stylesheet" href="pf.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="nav__home" href="../"><span aria-hidden="true">←</span> rasheedoduro.com</a>
+  <nav aria-label="Portfolio">
+    <a href="#work">Work</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <p class="label">Sheet 01 <span aria-hidden="true">/</span> Portfolio</p>
+    <h1 class="hero__name" aria-label="Rasheed Oduro"><span class="ln"><span>Rasheed</span></span><span class="ln"><span>Oduro</span></span></h1>
+    <p class="dim" aria-label="Engineer and illustrator"><span>Engineer</span><i aria-hidden="true"></i><span>Illustrator</span></p>
+    <p class="hero__lead"><em>Analytical imagination.</em> Engineering logic, character-driven illustration and warm, conversational writing, usually all in the same drawing.</p>
+  </section>
+
+  <section class="sec" id="work">
+    <header class="sec__head">
+      <p class="label">A <span aria-hidden="true">/</span> Selected work</p>
+      <h2>Things I have drawn and built</h2>
+    </header>
+    <div class="chips" role="group" aria-label="Filter work">
+      <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-filter="comics" aria-pressed="false">Comics</button>
+      <button type="button" class="chip" data-filter="character" aria-pressed="false">Character design</button>
+      <button type="button" class="chip" data-filter="illustration" aria-pressed="false">Illustration</button>
+      <button type="button" class="chip" data-filter="engineering" aria-pressed="false">Engineering</button>
+    </div>
+    <ul class="works" data-pf="works"></ul>
+  </section>
+
+  <section class="sec" id="projects">
+    <header class="sec__head">
+      <p class="label">B <span aria-hidden="true">/</span> Projects</p>
+      <h2>Ongoing worlds</h2>
+    </header>
+    <ul class="projects">
+      <li>
+        <a href="../wrenchtale/">
+          <span class="projects__kind">Webcomic · 2021 to now</span>
+          <span class="projects__name">Wrench Tale</span>
+          <span class="projects__desc">An engineering fantasy about a floating mountain and the boy trying to understand it. Two spins online, a third in print.</span>
+          <span class="projects__go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="../sheednshell/">
+          <span class="projects__kind">Comic strip · Every other Monday</span>
+          <span class="projects__name">Sheed n' Shell</span>
+          <span class="projects__desc">A slice-of-life couples comedy in black and white.</span>
+          <span class="projects__go" aria-hidden="true">→</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://rawsheezy.substack.com/" rel="noopener">
+          <span class="projects__kind">Newsletter · Substack</span>
+          <span class="projects__name">Kojo Flow</span>
+          <span class="projects__desc">Essays, character progression analyses and behind-the-scenes concept art for both comics.</span>
+          <span class="projects__go" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li>
+        <div>
+          <span class="projects__kind">Build · In progress</span>
+          <span class="projects__name">Planetary Gear</span>
+          <span class="projects__desc">A planetary gear set, designed and currently being built.</span>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="sec about" id="about">
+    <header class="sec__head">
+      <p class="label">C <span aria-hidden="true">/</span> About</p>
+      <h2>Two disciplines, one desk</h2>
+    </header>
+    <div class="about__body">
+      <p class="about__lede">I'm Rasheed Oduro, an engineer and illustrator.</p>
+      <p>My instinct is to understand how a thing works, and that carries into the worlds I draw. Wrench Tale runs on mechanics and electromagnetism because I want its machines to make sense. Sheed n' Shell runs on married life, which makes less sense but is funnier.</p>
+      <p>I write about both, and about the craft behind them, in Kojo Flow.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Disciplines</dt><dd>Engineering, illustration, comics, writing</dd></div>
+      <div><dt>Comics</dt><dd>Wrench Tale, Sheed n' Shell</dd></div>
+      <div><dt>Writing</dt><dd>Kojo Flow</dd></div>
+      <div><dt>Online as</dt><dd>Rawsheezy</dd></div>
+    </dl>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <p class="label">D <span aria-hidden="true">/</span> Contact</p>
+    <h2>Commissions, collaborations, conventions.</h2>
+    <p class="contact__links">
+      <a class="btn" href="https://substack.com/@rawsheezy" rel="noopener">Message me on Substack</a>
+      <a class="btn btn--line" href="https://rawsheezy.substack.com/" rel="noopener">Read Kojo Flow</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="block" aria-label="Site details">
+  <div><span>Project</span>rasheedoduro.com</div>
+  <div><span>Drawn by</span>R. Oduro</div>
+  <div><span>Sheet</span>Portfolio, 1 of 1</div>
+  <div><span>Rev</span>2026</div>
+  <div><span>See also</span><a href="../wrenchtale/">Wrench Tale</a>, <a href="../sheednshell/">Sheed n' Shell</a>, <a href="../shop/">Shop</a></div>
+</footer>
+
+<dialog class="lightbox" data-pf="lightbox" aria-label="Artwork">
+  <form method="dialog"><button class="chip" aria-label="Close artwork">Close</button></form>
+  <img alt="" data-pf="lightbox-img">
+  <p data-pf="lightbox-cap"></p>
+</dialog>
+
+<script src="works.js" defer></script>
+<script src="site.js" defer></script>
+<script src="fx.js" defer></script>
+</body>
+</html>

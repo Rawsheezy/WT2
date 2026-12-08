@@ -1,0 +1,359 @@
+/* rasheedoduro.com landing: one comic page, three panels, three worlds. */
+:root {
+  --paper: #f4f0e8;
+  --ink: #14151a;
+  --mono: ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --pad: clamp(1rem, 3vw, 2.5rem);
+  --slant: 44px;
+  --gutter: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 var(--sans);
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem 1.5rem;
+  padding: 1.25rem var(--pad) 1rem;
+}
+.name {
+  margin: 0;
+  font: 600 clamp(1.75rem, 3.6vw, 2.75rem)/1 Fraunces, Georgia, serif;
+  letter-spacing: -.02em;
+}
+.tag {
+  margin: 0;
+  font: .75rem/1.4 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.top__side { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; }
+.shoplink {
+  padding: .5rem .85rem;
+  background: #f5b82e;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  color: var(--ink);
+  font: 600 .75rem/1 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform .15s, box-shadow .15s;
+  animation: rise .7s .24s cubic-bezier(.2, .8, .2, 1) backwards;
+}
+.shoplink:hover, .shoplink:focus-visible { transform: translate(-2px, -2px); box-shadow: 5px 5px 0 var(--ink); }
+.is-leaving .shoplink { opacity: 0; }
+
+/* ---------- panels ---------- */
+.doors {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter);
+  padding: 0 var(--pad);
+  min-height: 0;
+}
+.door {
+  position: relative;
+  flex: 1 0 auto;              /* stacked: each panel is as tall as its content needs */
+  min-width: 0;
+  min-height: 15rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: .5rem;
+  padding: 5.5rem clamp(1.25rem, 2.4vw, 2.25rem) clamp(1.25rem, 2.4vw, 2.25rem);
+  text-decoration: none;
+  transition: flex-grow .45s cubic-bezier(.2, .7, .2, 1);
+}
+.door > * { position: relative; }
+.door__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+svg.door__art { opacity: .3; }
+.door__no {
+  font: .75rem/1 var(--mono);
+  letter-spacing: .12em;
+  opacity: .7;
+}
+.door__title { line-height: .95; }
+.door__desc { max-width: 32ch; font-size: .95rem; }
+.door__meta {
+  font: .7rem/1.4 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  opacity: .75;
+}
+.door__enter {
+  margin-top: .5rem;
+  padding: .55rem .9rem;
+  font: 600 .8rem/1 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  transition: transform .2s;
+}
+.door:hover .door__enter,
+.door:focus-visible .door__enter { transform: translateX(6px); }
+.door:focus-visible { outline: none; }
+.door:focus-visible .door__enter { outline: 3px solid currentColor; outline-offset: 3px; }
+
+/* 01 Wrench Tale: black, bone, signal red */
+.door--wt {
+  background: #09090a radial-gradient(#ffffff1c 1px, transparent 1.5px) 0 0 / 9px 9px;
+  color: #e6e2dc;
+}
+.door--wt .door__title {
+  font: 500 clamp(2.1rem, 4.2vw, 3.8rem)/.9 "Pixelify Sans", var(--mono);
+  letter-spacing: .03em;
+  text-shadow: 3px 3px 0 #e5231b;
+}
+.door--wt .door__desc { font-family: var(--mono); font-size: .85rem; }
+.door--wt .door__no { color: #e5231b; opacity: 1; }
+.door--wt .door__enter { background: #e5231b; color: #09090a; }
+.gear { transform-box: fill-box; transform-origin: center; animation: spin 40s linear infinite; }
+.gear--b { animation-duration: 21s; animation-direction: reverse; opacity: .5; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* 02 Sheed n' Shell: pure black on pure white */
+.door--sns {
+  background: #fff radial-gradient(#111 1.3px, transparent 1.7px) 0 0 / 9px 9px;
+  background-clip: padding-box;
+  color: #111;
+}
+.door--sns::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(200deg, transparent 0 34%, #fff 34.2%);
+}
+.door--sns .door__title {
+  font: 700 clamp(2.1rem, 4.2vw, 3.75rem)/1 "Shantell Sans", "Segoe Print", cursive;
+  transform: rotate(-2.5deg);
+  transform-origin: left bottom;
+  margin-bottom: .25rem;
+}
+.door--sns .door__enter {
+  border: 2.5px solid #111;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  background: #fff;
+  box-shadow: 4px 4px 0 #111;
+}
+.door__bubbles i {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 3px solid #111;
+  border-radius: 50%;
+  font: 700 2rem/1 var(--sans);
+  font-style: normal;
+}
+.door__bubbles i::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border: solid #111;
+  border-width: 0 3px 3px 0;
+}
+.door__bubbles i:first-child { top: 1rem; right: 5.75rem; width: 60px; height: 48px; font-size: 1.4rem; }
+.door__bubbles i:first-child::after { left: 22%; transform: skewX(28deg) rotate(18deg); }
+.door__bubbles i:last-child { top: 1.6rem; right: 1rem; width: 66px; height: 52px; font-size: 1.4rem; }
+.door__bubbles i:last-child::after { right: 22%; transform: skewX(-28deg) rotate(62deg); }
+
+/* 03 Portfolio: drafting blue */
+.door--pf {
+  background:
+    linear-gradient(#ffffff24 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, #ffffff24 1px, transparent 1px) 0 0 / 28px 28px,
+    #1f3fbf;
+  color: #fff;
+}
+.door--pf .door__title {
+  font: 600 clamp(2.4rem, 4.8vw, 4.25rem)/.95 Fraunces, Georgia, serif;
+  letter-spacing: -.03em;
+}
+.door--pf .door__enter { background: #fff; color: #1f3fbf; }
+
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem 1.5rem;
+  padding: .9rem var(--pad) 1.1rem;
+  font: .72rem/1.4 var(--mono);
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.foot a { color: inherit; text-underline-offset: 3px; }
+
+/* ---------- wide screens: slanted comic gutters ---------- */
+@media (min-width: 860px) {
+  .doors { flex-direction: row; gap: 0; }
+  .door { flex: 1 1 0; min-height: 26rem; }
+  svg.door__art { opacity: 1; }
+  .door--pf .door__art { opacity: .8; }
+  .door__bubbles i:first-child { top: 12%; left: 14%; right: auto; width: 84px; height: 68px; font-size: 2rem; }
+  .door__bubbles i:last-child { top: 24%; right: 16%; width: 104px; height: 78px; font-size: 2rem; }
+  .door--wt {
+    clip-path: polygon(0 0, 100% 0, calc(100% - var(--slant)) 100%, 0 100%);
+    padding-right: calc(var(--slant) + 1rem);
+  }
+  .door--sns {
+    clip-path: polygon(var(--slant) 0, 100% 0, calc(100% - var(--slant)) 100%, 0 100%);
+    margin-inline: calc(var(--gutter) - var(--slant));
+    padding-inline: calc(var(--slant) + .75rem);
+  }
+  .door--pf {
+    clip-path: polygon(var(--slant) 0, 100% 0, 100% 100%, 0 100%);
+    padding-left: calc(var(--slant) + .75rem);
+  }
+  .door:hover, .door:focus-visible { flex-grow: 1.5; }
+}
+
+/* ==========================================================================
+   Flair. Everything below is motion and interaction; the page works without it.
+   hub.js feeds the pointer position in as --px / --py (-1 to 1) on each panel.
+   ========================================================================== */
+
+/* entrance: the name settles, then the three panels deal in left to right */
+.name { animation: rise .7s cubic-bezier(.2, .8, .2, 1) backwards; }
+.tag { animation: rise .7s .12s cubic-bezier(.2, .8, .2, 1) backwards; }
+.foot { animation: rise .7s .7s cubic-bezier(.2, .8, .2, 1) backwards; }
+.door { animation: door-in .85s cubic-bezier(.2, .8, .2, 1) backwards; }
+.door--wt { animation-delay: .1s; }
+.door--sns { animation-delay: .22s; }
+.door--pf { animation-delay: .34s; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes door-in { from { opacity: 0; transform: translateY(40px) scale(.97); } }
+
+/* parallax: art drifts against the pointer, the title drifts with it */
+.door__art {
+  transform: translate3d(calc(var(--px, 0) * -18px), calc(var(--py, 0) * -14px), 0);
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1), scale .5s cubic-bezier(.6, 0, .2, 1);
+}
+.door__title { translate: calc(var(--px, 0) * 7px) calc(var(--py, 0) * 4px); transition: translate .6s cubic-bezier(.2, .7, .2, 1); }
+
+/* 01: a scan line drops through the panel and the title misfires */
+.door--wt::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 2px;
+  background: #e5231b;
+  box-shadow: 0 0 18px 3px #e5231b;
+  opacity: 0;
+  pointer-events: none;
+}
+.door--wt:hover::after, .door--wt:focus-visible::after { animation: scan 1.9s linear infinite; }
+.door--wt:hover .door__title, .door--wt:focus-visible .door__title { animation: glitch 1.1s steps(1) infinite; }
+@keyframes scan { 0% { top: 0; opacity: .9; } 85% { opacity: .9; } 100% { top: 100%; opacity: 0; } }
+@keyframes glitch {
+  0%, 100% { text-shadow: 3px 3px 0 #e5231b; }
+  18% { text-shadow: -4px 2px 0 #e5231b, 4px -1px 0 #e6e2dc66; }
+  22% { text-shadow: 3px 3px 0 #e5231b; }
+  58% { text-shadow: 6px 1px 0 #e5231b; }
+  62% { text-shadow: 3px 3px 0 #e5231b; }
+}
+
+/* 02: the bubbles bob, swell on hover, and hub.js swaps what they say */
+.door__bubbles i {
+  animation: bob 3.2s ease-in-out infinite alternate;
+  transition: scale .3s cubic-bezier(.3, 1.7, .5, 1);
+}
+.door__bubbles i:last-child { animation-duration: 3.9s; animation-delay: -1.4s; }
+.door--sns:hover .door__bubbles i, .door--sns:focus-visible .door__bubbles i { scale: 1.1; }
+.door__bubbles i.is-pop { scale: 1.3; }
+.door--sns:hover .door__title, .door--sns:focus-visible .door__title { animation: wobble .7s ease-in-out; }
+@keyframes bob { from { translate: 0 0; rotate: -2deg; } to { translate: 0 -9px; rotate: 2deg; } }
+@keyframes wobble { 30% { rotate: 2.5deg; } 60% { rotate: -1.5deg; } 100% { rotate: 0deg; } }
+
+/* 03: the drawing inks itself in, then a crosshair and coordinates track the pointer */
+.draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.3s .7s cubic-bezier(.6, 0, .2, 1) forwards; }
+.draw--2 { animation-delay: 1s; }
+.draw--3 { animation-delay: 1.5s; animation-duration: .7s; }
+.sweep { transform-origin: 270px 120px; animation: spin 7s linear infinite; animation-play-state: paused; }
+.door--pf:hover .sweep, .door--pf:focus-visible .sweep { animation-play-state: running; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+.door__cross, .door__coords { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .door__cross {
+    display: block;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .25s;
+  }
+  .door__cross::before, .door__cross::after { content: ""; position: absolute; left: 0; top: 0; background: #fff; opacity: .6; }
+  .door__cross::before { right: 0; height: 1px; transform: translateY(var(--cy, 0px)); }
+  .door__cross::after { bottom: 0; width: 1px; transform: translateX(var(--cx, 0px)); }
+  .door__coords {
+    display: block;
+    position: absolute;
+    top: 1rem;
+    right: 1.1rem;
+    font: .68rem/1 var(--mono);
+    letter-spacing: .12em;
+    opacity: 0;
+    transition: opacity .25s;
+  }
+  .door--pf:hover .door__cross { opacity: 1; }
+  .door--pf:hover .door__coords { opacity: .85; }
+}
+
+.foot__keys { display: none; }
+.foot kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: .1em .3em;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+  font: inherit;
+  text-align: center;
+}
+@media (hover: hover) and (pointer: fine) and (min-width: 860px) { .foot__keys { display: inline; } }
+
+/* leaving: the chosen panel takes the whole page before the next site loads */
+.is-leaving .top, .is-leaving .foot { opacity: 0; transition: opacity .3s; }
+.is-leaving .door {
+  pointer-events: none;
+  transition: flex-grow .5s cubic-bezier(.6, 0, .2, 1), opacity .35s, padding .5s cubic-bezier(.6, 0, .2, 1), margin .5s cubic-bezier(.6, 0, .2, 1);
+}
+.is-leaving .door:not(.is-picked) { opacity: 0; }
+.is-leaving .is-picked .door__art { scale: 1.18; }
+@media (min-width: 860px) {
+  .is-leaving .door:not(.is-picked) { flex-grow: 0; padding-inline: 0; margin-inline: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gear, .name, .tag, .foot, .door, .door__bubbles i, .sweep { animation: none; }
+  .draw { animation: none; stroke-dashoffset: 0; }
+  .door--wt:hover::after, .door--wt:hover .door__title, .door--sns:hover .door__title { animation: none; }
+  .door, .door__enter, .door__art, .door__title, .door__bubbles i { transition: none; }
+  .door__art { transform: none; }
+  .door__title { translate: none; }
+}
