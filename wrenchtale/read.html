@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Wrench Tale</title>
+<meta name="description" content="Read Wrench Tale, the Magnetpunk webcomic by Rasheed Oduro, page by page.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#09090a">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Pixelify+Sans:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="wt.css">
+</head>
+<body class="reading">
+<a class="skip" href="#main">Skip to the comic</a>
+
+<main id="main" class="reader" data-reader-root>
+
+  <header class="bar bar--reader">
+    <a class="bar__back" href="./"><span aria-hidden="true">←</span> <span class="bar__logo">Wrench Tale</span></a>
+    <div class="jump">
+      <label class="visually-hidden" for="jump">Jump to page</label>
+      <select id="jump" data-reader="select"></select>
+      <span class="jump__count" data-reader="counter"></span>
+    </div>
+  </header>
+
+  <div class="progress" aria-hidden="true"><i data-wt="progress"></i></div>
+
+  <h1 class="reader__title" data-reader="title" aria-live="polite">Wrench Tale</h1>
+
+  <div class="stage" data-reader="stage"></div>
+
+  <nav class="pager" aria-label="Comic pages">
+    <button type="button" class="btn btn--ghost" data-reader="first" aria-label="First page">«</button>
+    <button type="button" class="btn btn--ghost" data-reader="prev"><span aria-hidden="true">‹</span> Prev</button>
+    <button type="button" class="btn" data-reader="next">Next <span aria-hidden="true">›</span></button>
+    <button type="button" class="btn btn--ghost" data-reader="last" aria-label="Latest page">»</button>
+  </nav>
+
+  <p class="reader__hint">Arrow keys, swipe, or click either side of the page to turn it.
+    <a data-wt="original" href="https://wrenchtale.thecomicseries.com/" rel="noopener">Comments for this page on ComicFury</a></p>
+
+</main>
+
+<script src="../assets/reader.js" defer></script>
+<script src="pages/sizes.js" defer></script>
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>

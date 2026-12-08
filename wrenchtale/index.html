@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrench Tale · An engineering fantasy webcomic</title>
+<meta name="description" content="Wrench Tale is a Magnetpunk webcomic by Rasheed Oduro: a colossal floating mountain, Flux Engineers, and a boy who wants to know why it stays up. New pages every Friday.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#09090a">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&amp;family=Pixelify+Sans:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="wt.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="bar__back" href="../"><span aria-hidden="true">←</span> Rasheed Oduro</a>
+  <nav class="bar__nav" aria-label="Wrench Tale">
+    <a href="#world">World</a>
+    <a href="#cast">Cast</a>
+    <a href="#spins">Spins</a>
+    <a href="../shop/">Shop</a>
+    <a class="btn btn--sm" href="read.html#latest">Read</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero__copy">
+      <p class="eyebrow">An engineering fantasy <span aria-hidden="true">//</span> Magnetpunk</p>
+      <h1 class="logo" data-text="Wrench&#10;Tale">Wrench<br>Tale</h1>
+      <p class="hero__sub">The electromagnetically charged world of wonder.</p>
+      <p class="hero__lead">A colossal mountain floats above an empty expanse. Nobody knows where it came from or why it stays up. Alset Alokin, a boy sparked to become a Flux Engineer, leaves the classroom to find out.</p>
+      <div class="hero__cta">
+        <a class="btn" href="read.html#first">Start at the First Spin</a>
+        <a class="btn btn--ghost" href="read.html#latest">Latest page</a>
+        <a class="btn btn--ghost" href="read.html" data-wt="continue" hidden>Continue reading</a>
+      </div>
+      <ul class="readout" aria-label="Status">
+        <li><b data-wt="count">114</b> pages online</li>
+        <li><b>Fridays</b> 1 to 3 new pages</li>
+        <li><b>3</b> spins so far</li>
+      </ul>
+    </div>
+
+    <svg class="mount" viewBox="0 0 600 540" role="img" aria-label="A craggy mountain floating above a flat, empty expanse, ringed by magnetic field lines.">
+      <defs>
+        <pattern id="tone" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.05" fill="#09090a"/></pattern>
+        <pattern id="tone-lt" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#09090a"/></pattern>
+      </defs>
+      <g fill="none" stroke="#e5231b">
+        <path d="M15 270A285 122 0 0 1 585 270" stroke-width="1" opacity=".4"/>
+        <path class="flow" d="M70 270A230 90 0 0 1 530 270" stroke-width="1.5" stroke-dasharray="2 10" opacity=".7"/>
+        <path d="M130 270A170 60 0 0 1 470 270" stroke-width="1" opacity=".85"/>
+      </g>
+      <g class="sparks sparks--back"></g>
+      <g class="bob">
+        <polygon fill="#e6e2dc" points="150,262 178,214 204,226 238,150 262,172 300,78 334,150 360,128 398,206 428,196 462,258 440,292 412,300 392,356 366,348 344,420 322,398 302,476 284,410 258,392 240,330 204,316 180,286"/>
+        <polygon fill="url(#tone-lt)" points="150,262 178,214 204,226 238,150 262,172 300,78 318,190 310,300 302,476 284,410 258,392 240,330 204,316 180,286"/>
+        <polygon fill="url(#tone)" points="300,78 334,150 360,128 398,206 428,196 462,258 440,292 412,300 392,356 366,348 344,420 322,398 302,476 310,300 318,190"/>
+        <g fill="none" stroke="#09090a" stroke-width="1.5" stroke-linejoin="round">
+          <polyline points="300,78 318,190 310,300 302,476"/>
+          <polyline points="238,150 252,236 240,330"/>
+          <polyline points="360,128 372,232 392,356"/>
+          <polyline points="178,214 214,268 204,316"/>
+          <polyline points="428,196 418,262 412,300"/>
+        </g>
+      </g>
+      <g class="bob bob--late" fill="#e6e2dc">
+        <polygon points="112,318 128,300 144,314 136,338 120,340"/>
+        <polygon points="478,330 492,318 506,330 498,352 486,350"/>
+        <polygon points="232,452 242,442 252,454 244,468"/>
+        <polygon points="388,428 396,420 406,430 398,444"/>
+      </g>
+      <g fill="none" stroke="#e5231b">
+        <path d="M130 270A170 60 0 0 0 470 270" stroke-width="1" opacity=".85"/>
+        <path class="flow" d="M70 270A230 90 0 0 0 530 270" stroke-width="1.5" stroke-dasharray="2 10" opacity=".7"/>
+        <path d="M15 270A285 122 0 0 0 585 270" stroke-width="1" opacity=".4"/>
+      </g>
+      <g class="sparks sparks--front"></g>
+      <ellipse cx="302" cy="516" rx="96" ry="7" fill="#e5231b" opacity=".3"/>
+      <path d="M0 516h600" stroke="#e6e2dc" stroke-width="1" stroke-dasharray="1 7" opacity=".6"/>
+    </svg>
+  </section>
+
+  <section class="sec" id="world">
+    <header class="sec__head">
+      <span class="sec__no">01</span>
+      <h2>The World</h2>
+      <p>Industrial, mechanical, and running on charge. Here is what is known so far.</p>
+    </header>
+    <div class="grid grid--4">
+      <article class="plate">
+        <h3>The Mountain</h3>
+        <p>It rises above an empty expanse and does not come down. Where it came from and what holds it there is the question under everything else.</p>
+      </article>
+      <article class="plate">
+        <h3>Flux Engineers</h3>
+        <p>Licensed masters of mechanics and electromagnetism. Since a mysterious shift, real masters have become scarce.</p>
+      </article>
+      <article class="plate">
+        <h3>The Ruins</h3>
+        <p>Old sites hold machines that nobody built, as far as anyone can tell. Their origin is unknown.</p>
+      </article>
+      <article class="plate">
+        <h3>The Auction</h3>
+        <p>Alset hears of the illustrious “Auction” and learns that something else is operating beneath all of this. Or above it.</p>
+      </article>
+    </div>
+    <blockquote class="pull">
+      <p>“Factions spin like gears in an immense machine.”</p>
+    </blockquote>
+  </section>
+
+  <section class="sec" id="cast">
+    <header class="sec__head">
+      <span class="sec__no">02</span>
+      <h2>The Cast</h2>
+      <p>Four people caught in the same field.</p>
+    </header>
+    <div class="grid grid--4">
+      <article class="plate dossier">
+        <div class="dossier__pic" aria-hidden="true"><span>A</span></div>
+        <p class="dossier__role">Protagonist</p>
+        <h3>Alset Alokin</h3>
+        <p>A curious pre-teen who wants to be a Flux Engineer and would rather learn in the field than in a classroom. He has caught a signal and intends to follow it.</p>
+      </article>
+      <article class="plate dossier">
+        <div class="dossier__pic" aria-hidden="true"><span>C</span></div>
+        <p class="dossier__role">A young force for justice</p>
+        <h3>Celise</h3>
+        <p>Empathetic and determined. She is hunting a fugitive from her own nation.</p>
+      </article>
+      <article class="plate dossier">
+        <div class="dossier__pic" aria-hidden="true"><span>S</span></div>
+        <p class="dossier__role">Motives unknown</p>
+        <h3>Stix</h3>
+        <p>Quiet and enigmatic. He pulls threads that nobody else can see.</p>
+      </article>
+      <article class="plate dossier">
+        <div class="dossier__pic" aria-hidden="true"><span>G</span></div>
+        <p class="dossier__role">The young veiled warden</p>
+        <h3>Gizem</h3>
+        <p>Introverted, wounded, and half hidden behind a mask. She wants friendship without prejudice. First seen in the Second Spin.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="spins">
+    <header class="sec__head">
+      <span class="sec__no">03</span>
+      <h2>The Spins</h2>
+      <p>Each issue of Wrench Tale is a spin.</p>
+    </header>
+    <ol class="spins">
+      <li class="plate spin">
+        <span class="spin__no" aria-hidden="true">1</span>
+        <div class="spin__body">
+          <h3>A New Place</h3>
+          <p>First Spin · 45 pages · 2021 to 2022 · currently being re-tooled</p>
+        </div>
+        <div class="spin__act">
+          <a class="btn btn--ghost" href="read.html#1">Read <span class="visually-hidden">the First Spin</span></a>
+          <a class="btn" href="../shop/#wt-spin-1">Buy <span class="visually-hidden">the First Spin</span></a>
+        </div>
+      </li>
+      <li class="plate spin">
+        <span class="spin__no" aria-hidden="true">2</span>
+        <div class="spin__body">
+          <h3>Discovery</h3>
+          <p>Second Spin · 69 pages · 2025 to 2026 · Alset travels on with new friends and learns of the Auction</p>
+        </div>
+        <div class="spin__act">
+          <a class="btn btn--ghost" href="read.html#46">Read <span class="visually-hidden">the Second Spin</span></a>
+          <a class="btn" href="../shop/#wt-spin-2">Buy <span class="visually-hidden">the Second Spin</span></a>
+        </div>
+      </li>
+      <li class="plate spin spin--locked">
+        <span class="spin__no" aria-hidden="true">3</span>
+        <div class="spin__body">
+          <h3>Junction</h3>
+          <p>Third Spin · complete · not online to read, only to buy</p>
+        </div>
+        <div class="spin__act">
+          <a class="btn" href="../shop/#wt-spin-3">Buy <span class="visually-hidden">the Third Spin</span></a>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot__sign">Tool up.</p>
+  <nav class="foot__links" aria-label="Elsewhere">
+    <a href="../shop/">Shop</a>
+    <a href="https://wrenchtale.substack.com/" rel="noopener">Wrench Tale on Substack</a>
+    <a href="https://wrenchtale.thecomicseries.com/" rel="noopener">ComicFury mirror</a>
+    <a href="https://rawsheezy.substack.com/" rel="noopener">Kojo Flow</a>
+    <a href="../sheednshell/">Sheed n' Shell</a>
+    <a href="../portfolio/">Portfolio</a>
+  </nav>
+  <p class="foot__copy">© 2021 to 2026 Rasheed Oduro (Rawsheezy)</p>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+<script src="fx.js" defer></script>
+</body>
+</html>
