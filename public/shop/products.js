@@ -24,7 +24,7 @@
       series: 'Wrench Tale', issue: 'First Spin', number: 1,
       title: 'A New Place',
       blurb: 'The first issue of Wrench Tale, where the story starts.',
-      cover: '',
+      cover: '../wrenchtale/pages/spin-2/000-cover.webp',
       formats: [
         { type: 'digital', price: '', url: '' },
         { type: 'print',   price: '', url: '' }
@@ -46,7 +46,7 @@
       series: 'Wrench Tale', issue: 'Third Spin', number: 3,
       title: 'Junction',
       blurb: 'The third issue. This one is not available to read online.',
-      cover: '',
+      cover: '../wrenchtale/pages/spin-2/000-cover.webp',
       formats: [
         { type: 'digital', price: '', url: '' },
         { type: 'print',   price: '', url: '' }
