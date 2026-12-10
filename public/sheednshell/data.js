@@ -14,13 +14,18 @@
   'use strict';
 
   var STRIPS = [
-    { title: 'Cuddles', date: '2026-12-07', file: '001.webp', width: 1800, height: 600,
+    { title: 'It Starts', date: '2026-12-07', file: '001.webp', width: 1800, height: 600,
+    alt: "He actually did it!" },
+    { title: 'Cuddles', date: '', file: '002.webp', width: 1800, height: 600,
     alt: "Can't avoid the cuddles" },
-    { title: '', date: '', file: '002.webp' },
-    { title: '', date: '', file: '003.webp' },
-    { title: '', date: '', file: '004.webp' },
-    { title: '', date: '', file: '005.webp' },
-    { title: '', date: '', file: '006.webp' }
+    { title: '', date: '', file: '003.webp', width: 1800, height: 600,
+    alt: "Can't avoid the cuddles" },
+    { title: '', date: '', file: '004.webp', width: 1800, height: 600,
+    alt: "Can't avoid the cuddles" },
+    { title: '', date: '', file: '005.webp', width: 1800, height: 600,
+    alt: "Can't avoid the cuddles" },
+    { title: '', date: '', file: '006.webp', width: 1800, height: 600,
+    alt: "Can't avoid the cuddles" },
   ];
 
   window.SNS = {
