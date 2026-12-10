@@ -13,6 +13,9 @@
 window.PF_WORKS = [
   { title: 'Wrench Tale, Second Spin cover', cat: 'comics',       year: '', file: '' },
   { title: 'Alset Alokin, character sheet',  cat: 'character',    year: '', file: '' },
+  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: '' },
+  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: '' },
+  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: '' },
   { title: 'Gizem, design progression',      cat: 'character',    year: '', file: '' },
   { title: 'Sheed n\' Shell, a favourite strip', cat: 'comics',   year: '', file: '' },
   { title: 'The floating mountain',          cat: 'illustration', year: '', file: '' },
