@@ -14,8 +14,8 @@
   'use strict';
 
   var STRIPS = [
-    { title: 'Cuddles', date: '12-07-2026', file: '001.webp', width: 1800, height: 600,
-    alt: 'Cant avoid the cuddles' },
+    { title: 'Cuddles', date: '2026-12-07', file: '001.webp', width: 1800, height: 600,
+    alt: "Can't avoid the cuddles" },
     { title: '', date: '', file: '002.webp' },
     { title: '', date: '', file: '003.webp' },
     { title: '', date: '', file: '004.webp' },
