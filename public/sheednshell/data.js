@@ -14,12 +14,13 @@
   'use strict';
 
   var STRIPS = [
-    { title: '', date: '', file: '' },
-    { title: '', date: '', file: '' },
-    { title: '', date: '', file: '' },
-    { title: '', date: '', file: '' },
-    { title: '', date: '', file: '' },
-    { title: '', date: '', file: '' }
+    { title: 'Cuddles', date: '12-07-2026', file: '001.webp', width: 1800, height: 600,
+    alt: 'Cant avoid the cuddles' },
+    { title: '', date: '', file: '002.webp' },
+    { title: '', date: '', file: '003.webp' },
+    { title: '', date: '', file: '004.webp' },
+    { title: '', date: '', file: '005.webp' },
+    { title: '', date: '', file: '006.webp' }
   ];
 
   window.SNS = {
