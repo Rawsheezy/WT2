@@ -14,17 +14,17 @@
   'use strict';
 
   var STRIPS = [
-    { title: 'It Starts', date: '2026-12-07', file: '001.webp', width: 1800, height: 600,
+    { title: 'It Starts', date: '2026-12-07', file: 'sns_001.webp', width: 1800, height: 600,
     alt: "He actually did it!" },
-    { title: 'Cuddles', date: '', file: '002.webp', width: 1800, height: 600,
+    { title: 'Cuddles', date: '', file: 'sns_002.webp', width: 1800, height: 600,
     alt: "Can't avoid the cuddles" },
-    { title: '', date: '', file: '003.webp', width: 1800, height: 600,
+    { title: 'King Sheed', date: '', file: 'sns_003.webp', width: 1800, height: 600,
     alt: "Can't avoid the cuddles" },
-    { title: '', date: '', file: '004.webp', width: 1800, height: 600,
+    { title: '', date: '', file: 'sns_004.webp', width: 1800, height: 600,
     alt: "Can't avoid the cuddles" },
-    { title: '', date: '', file: '005.webp', width: 1800, height: 600,
+    { title: '', date: '', file: 'sns_005.webp', width: 1800, height: 600,
     alt: "Can't avoid the cuddles" },
-    { title: '', date: '', file: '006.webp', width: 1800, height: 600,
+    { title: '', date: '', file: 'sns_006.webp', width: 1800, height: 600,
     alt: "Can't avoid the cuddles" },
   ];
 
