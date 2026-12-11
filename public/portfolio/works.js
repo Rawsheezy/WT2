@@ -12,13 +12,14 @@
  */
 window.PF_WORKS = [
   { title: 'Wrench Tale, Second Spin cover', cat: 'comics',       year: '', file: '' },
+  { title: 'Alset Alokin',  cat: 'illustration',    year: '2026', file: 'Alset_boost2.webp' },
   { title: 'Alset Alokin, character sheet',  cat: 'character',    year: '', file: '' },
-  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: '' },
-  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: '' },
-  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: '' },
-  { title: 'Gizem, design progression',      cat: 'character',    year: '', file: '' },
+  { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: 'STICKER_ALSET.webp' },
+  { title: 'Celise, sticker',  cat: 'character',    year: '2026', file: 'STICKER_CELISE.webp' },
+  { title: 'Stix, sticker',  cat: 'character',    year: '2026', file: 'STICKER_STIX.webp' },
+  { title: 'Logo, sticker',  cat: 'character',    year: '2026', file: 'TICKER_LOGO.webp' },
   { title: 'Sheed n\' Shell, a favourite strip', cat: 'comics',   year: '', file: '' },
-  { title: 'The floating mountain',          cat: 'illustration', year: '', file: '' },
+  { title: 'The floating mountain',          cat: 'illustration', year: '2020', file: 'WTPage5.webp' },
   { title: 'Planetary gear study',           cat: 'engineering',  year: '', file: '' },
   { title: 'Ché, design progression',        cat: 'character',    year: '', file: '' },
   { title: 'Convention print',               cat: 'illustration', year: '', file: '' }
