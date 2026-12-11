@@ -11,13 +11,13 @@
  * Entries without `file` show an empty frame, so the eight below are suggested slots.
  */
 window.PF_WORKS = [
-  { title: 'Wrench Tale, Second Spin cover', cat: 'comics',       year: '', file: '' },
+  { title: 'Wrench Tale, Second Spin cover', cat: 'comics',       year: '2025', file: 'Wrench Tale Chapter 2_color_sq.webp' },
   { title: 'Alset Alokin',  cat: 'illustration',    year: '2026', file: 'Alset_boost2.webp' },
-  { title: 'Alset Alokin, character sheet',  cat: 'character',    year: '', file: '' },
+  { title: 'Alset Alokin, character sheet',  cat: 'character',    year: '2026', file: 'Alset_boost2.webp' },
   { title: 'Alset Alokin, sticker',  cat: 'character',    year: '2026', file: 'STICKER_ALSET.webp' },
   { title: 'Celise, sticker',  cat: 'character',    year: '2026', file: 'STICKER_CELISE.webp' },
   { title: 'Stix, sticker',  cat: 'character',    year: '2026', file: 'STICKER_STIX.webp' },
-  { title: 'Logo, sticker',  cat: 'character',    year: '2026', file: 'TICKER_LOGO.webp' },
+  { title: 'Logo, sticker',  cat: 'character',    year: '2026', file: 'STICKER_LOGO.webp' },
   { title: 'Sheed n\' Shell, a favourite strip', cat: 'comics',   year: '', file: '' },
   { title: 'The floating mountain',          cat: 'illustration', year: '2020', file: 'WTPage5.webp' },
   { title: 'Planetary gear study',           cat: 'engineering',  year: '', file: '' },
